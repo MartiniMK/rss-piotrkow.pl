@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:24:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:10:25 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,20 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Warsztaty Świąteczne Rada Osiedla Armii Krajowej</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/warsztaty-swiateczne-rada-osiedla-armii-krajowej-r4722</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">a9ee8faad8f5a9c6e6831bbb070e6acaf9d256d6ecf4d63323015800e9ce399c</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Uroczyste ślubowanie pierwszoklasistów w Szkole Podstawowej nr 5</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/uroczyste-slubowanie-pierwszoklasistow-w-szkole-podstawowej-nr-5-r4704</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">5a399e2d436d8d98668262307328721dd0332796551823dbadf5d851088f8a5a</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Weekend w Piotrkowie – sprawdź, co dzieje się w ostatni weekend listopada!</title>
@@ -86,11 +72,25 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Nowoczesna pracownia ekologiczno-chemiczna powstała w III LO</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/nowoczesna-pracownia-ekologiczno-chemiczna-powstala-w-iii-lo-r4723</link>
+      <title>Podaruj dom i zmień życie bezdomnego przyjaciela!</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/podaruj-dom-i-zmien-zycie-bezdomnego-przyjaciela-r4725</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">ce5bbae34958b3beb7bd46406ab611c2286f88d0913aca53c8fe13fe64ac5191</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">3ba4b99a35fdea2e7d36ff2f02c4ea9ebd86308dd591dd8fd7bdc5b385726f2c</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Turnus 2027 w ramach Dobrowolnej Zasadniczej Służby Wojskowej</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/i-turnus-2027-w-ramach-dobrowolnej-zasadniczej-sluzby-wojskowej-r4726</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">1c97ac79f283fe651bddb642925aaecf075cfa5ce3ce5caf1057485001aa49c4</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mikołajki 2026 w Piotrkowie – weekend pełny atrakcji!</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/mikolajki-2026-w-piotrkowie-weekend-pelny-atrakcji-r4729</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">0035054711252a51a274fd3f669af42f70f0f1c429e5329d2da5c72d4eee1628</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
