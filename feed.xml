@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:42:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:07:51 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -23,20 +23,6 @@
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Urząd bez barier – mieszkańcy szybciej i łatwiej skorzystają z usług administracyjnych</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/urzad-bez-barier-mieszkancy-szybciej-i-latwiej-skorzystaja-z-uslug-administracyjnych-r4719</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">b448bcc034f7c166b9fed2e133e8c154dabba9669eed776887f1d22e1ed8d34b</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>I sesja Młodzieżowej Rady Miasta – radni złożą ślubowanie</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/i-sesja-mlodziezowej-rady-miasta-radni-zloza-slubowanie-r4721</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">5a0ef0b49a884755064d7d76d2462ad0915df920f047a52287b2f74e2baecba2</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Podaruj dom i zmień życie bezdomnego przyjaciela!</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/podaruj-dom-i-zmien-zycie-bezdomnego-przyjaciela-r4725</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
@@ -48,6 +34,13 @@
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/i-turnus-2027-w-ramach-dobrowolnej-zasadniczej-sluzby-wojskowej-r4726</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">1c97ac79f283fe651bddb642925aaecf075cfa5ce3ce5caf1057485001aa49c4</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mikołajki 2026 w Piotrkowie – weekend pełny atrakcji!</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/mikolajki-2026-w-piotrkowie-weekend-pelny-atrakcji-r4729</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">0035054711252a51a274fd3f669af42f70f0f1c429e5329d2da5c72d4eee1628</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
@@ -91,6 +84,13 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">5db651cf9804bd68fca5924a41acc303b70271f78bb6f96da60c9082efd055be</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rynek Trybunalski rozświetli świąteczna choinka!</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/rynek-trybunalski-rozswietli-swiateczna-choinka-r4739</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">1c6d4e1cc855889883eab93e5d6cd67c307b12fade7b1515024413c97eeb72d2</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
