@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:28:42 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,34 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>I Turnus 2027 w ramach Dobrowolnej Zasadniczej Służby Wojskowej</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/i-turnus-2027-w-ramach-dobrowolnej-zasadniczej-sluzby-wojskowej-r4726</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">1c97ac79f283fe651bddb642925aaecf075cfa5ce3ce5caf1057485001aa49c4</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mikołajki 2026 w Piotrkowie – weekend pełny atrakcji!</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/mikolajki-2026-w-piotrkowie-weekend-pelny-atrakcji-r4729</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">0035054711252a51a274fd3f669af42f70f0f1c429e5329d2da5c72d4eee1628</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Marznące opady na drogach. Piaskarki już wyjechały</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/marznace-opady-na-drogach.-piaskarki-juz-wyjechaly-r4731</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">47ab7e299a7552676c8e66914faf64d33ca04e7e492eeb081476e105a8a9d104</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>To był rok piotrkowskich stowarzyszeń i organizacji pozarządowych</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/to-byl-rok-piotrkowskich-stowarzyszen-i-organizacji-pozarzadowych-r4732</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">10e231444971b3735ccde689e7eaca59f7dc9e1b796e54c09e4717c94d286a7d</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Pomarańczowa Linia z pomocą młodym Piotrkowianom</title>
@@ -86,11 +58,39 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Spotkania informacyjne o programie „Czyste Powietrze”</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/spotkania-informacyjne-o-programie-czyste-powietrze-r4740</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">72dbe8adda47dbb7437d7a51086e29a532ab08efa943a5110f1013542d6e38dd</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Mikołajkowy Turniej Karate</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/mikolajkowy-turniej-karate-r4741</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">35e1e71f739a45d016fd9b11297ed3989942db68c5f5566c0463f46d419066c7</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rynek rozświetliła świąteczna choinka</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/rynek-rozswietlila-swiateczna-choinka-r4743</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">afa5fc0968d963f3eaa4e92bfc68fdae2d54a7c20b0779d4baeb3b8fb25fe55d</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dzienny Dom Pomocy Społecznej nieczynny 11 grudnia</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/dzienny-dom-pomocy-spolecznej-nieczynny-11-grudnia-r4744</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">85df3a61fd66d0e13ad7da3e95098ad66240b6b964a9b55d7c32bb2feac8c52d</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uwaga na marznące opady deszczu</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/uwaga-na-marznace-opady-deszczu-r4747</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">2217c9fbe1ed4314d5129007638e9fa309fd1406b8b59c02534bb16378d79efa</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
