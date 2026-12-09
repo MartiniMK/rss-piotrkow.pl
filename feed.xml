@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:48:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:10:47 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -23,27 +23,6 @@
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Spotkania informacyjne o programie „Czyste Powietrze”</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/spotkania-informacyjne-o-programie-czyste-powietrze-r4740</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">72dbe8adda47dbb7437d7a51086e29a532ab08efa943a5110f1013542d6e38dd</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mikołajkowy Turniej Karate</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/mikolajkowy-turniej-karate-r4741</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">35e1e71f739a45d016fd9b11297ed3989942db68c5f5566c0463f46d419066c7</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rynek rozświetliła świąteczna choinka</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/rynek-rozswietlila-swiateczna-choinka-r4743</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">afa5fc0968d963f3eaa4e92bfc68fdae2d54a7c20b0779d4baeb3b8fb25fe55d</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Dzienny Dom Pomocy Społecznej nieczynny 11 grudnia</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/dzienny-dom-pomocy-spolecznej-nieczynny-11-grudnia-r4744</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
@@ -56,13 +35,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">2217c9fbe1ed4314d5129007638e9fa309fd1406b8b59c02534bb16378d79efa</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>W Szkole Podstawowej nr 5 niczym w świecie Harry'ego Pottera</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/w-szkole-podstawowej-nr-5-niczym-w-swiecie-harryego-pottera-r4748</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">55b9d52df85db824a1839781458dea6d368b1fc0c589751dbd066bd649bc7ba8</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Jarmark świąteczny w Piotrkowie już w niedzielę!</title>
@@ -91,6 +63,20 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">8ea62996a10e091c171fbd20551dd46583ad989cb56a14da98b0684a2367ce71</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Niezwykły portret Piotrkowa oczami młodych plastyków</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/niezwykly-portret-piotrkowa-oczami-mlodych-plastykow-r4753</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">b9d9dd354e5515635d2d55662628004ebdb799d2cc0d66a7e3df52730d59704c</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uczniowie SP11 trzecią siłą województwa łódzkiego w tenisie stołowym</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/uczniowie-sp11-trzecia-sila-wojewodztwa-lodzkiego-w-tenisie-stolowym-r4757</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">802dc3f5eac2c0ba3e9cd07d3eeacfc2176c001ee1e43b38390c49da46a9019f</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
