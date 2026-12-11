@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:54:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:35:29 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,20 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jarmark świąteczny w Piotrkowie już w niedzielę!</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/jarmark-swiateczny-w-piotrkowie-juz-w-niedziele-r4749</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">8c8cbc098fe782ef675968571a9ccd5b0edfe99654d50c872c1b077cf2a5e3f2</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Willa „Wanda” – szansa na uratowanie zabytku i nowe miejsce dla seniorów</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/willa-wanda-szansa-na-uratowanie-zabytku-i-nowe-miejsce-dla-seniorow-r4750</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">62fe56c0f8d8642d90909fbbeeb6c39ac66d814c2f52ffe2c262bf5226189617</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Trwa rekrutacja do sieci Konsulatów i Ambasad Unijnego Dialogu Młodzieżowego</title>
@@ -91,6 +77,20 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">6165cda95a1ee4a63c6dbc36b8037df5a668ea5f4e66174648e29ce00dc8bb2b</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rada Osiedla Armii Krajowej zaprasza samotnych mieszkańców na wigilię</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/rada-osiedla-armii-krajowej-zaprasza-samotnych-mieszkancow-na-wigilie-r4764</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">2aba83fecee60da961ad3c2c1f53c6717fa09876828dc7a94b58370f2d5f3912</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zmiany w organizacji ruchu na ul. Wysokiej – będzie bezpieczniej</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/zmiany-w-organizacji-ruchu-na-ul.-wysokiej-bedzie-bezpieczniej-r4767</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">597dcba2cb3db8f55ebe4f872eb3228a4d9b421a3b95e6316e3d45eb6eaddfc8</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
