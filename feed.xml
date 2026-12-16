@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:58:18 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,13 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>W Piotrkowie ruszyło oznaczanie punktów schronienia</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/w-piotrkowie-ruszylo-oznaczanie-punktow-schronienia-r4759</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">1d6fd53dde612391842946a32d3e4f46b2ee35a934cf518a2ea5da53c64a9160</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Rada Osiedla „Wyzwolenia” zaprasza na wigilię</title>
@@ -90,6 +83,13 @@
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/nikt-nie-rodzi-sie-rodzicem-kampania-ministerstwa-rodziny-pracy-i-polityki-spolecznej-r4770</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">b758d9549580ee8db491d2be9a51610e42c1b7d88ad4a3002833f3b055a221c4</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Honorowi dawcy krwi mają w Piotrkowie swoje rondo</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/honorowi-dawcy-krwi-maja-w-piotrkowie-swoje-rondo-r4774</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">5fd2458aa2e98b2e6780ff88ef2087f3f07e90918d7bbce64085a7f7c5c3b5f6</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
