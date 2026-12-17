@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:58:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:08:21 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,20 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rada Osiedla „Wyzwolenia” zaprasza na wigilię</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/rada-osiedla-wyzwolenia-zaprasza-na-wigilie-r4760</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">9f5851341690fcf7924cc12a609cf2c34a40a38005cdf94be582a06bb25f3b72</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gdzie szukać pomocy podczas zimy?</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/gdzie-szukac-pomocy-podczas-zimy-r4761</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">37061a2ab9c0ad9623611516d01acd72fa9eff7dbac6af6d69a698aa3bd3cc32</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Umowy na milionowe dofinansowanie dla czterech piotrkowskich szkół</title>
@@ -91,6 +77,20 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">5fd2458aa2e98b2e6780ff88ef2087f3f07e90918d7bbce64085a7f7c5c3b5f6</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>PSZOK nieczynny w sylwestra</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/pszok-nieczynny-w-sylwestra-r4775</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">5ea20d3e5631ad6e8f3552173270f5cfa2a8857d8dce897ca4532a9a33bf4516</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>W weekend otwarcie miejskiego lodowiska przy ul. Żwirki – niespodzianki i wejście za złotówkę</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/w-weekend-otwarcie-miejskiego-lodowiska-przy-ul.-zwirki-niespodzianki-i-wejscie-za-zlotowke-r4776</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">6806e8b163351aa8ea73689a6f20a5df5b36e3757f34dee93560bb600bb4f798</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
