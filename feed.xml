@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:28:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:51:40 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,13 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zmiany w organizacji ruchu na ul. Wysokiej – będzie bezpieczniej</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/zmiany-w-organizacji-ruchu-na-ul.-wysokiej-bedzie-bezpieczniej-r4767</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">597dcba2cb3db8f55ebe4f872eb3228a4d9b421a3b95e6316e3d45eb6eaddfc8</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Kilkuset uczniów na Ogólnopolskim Tygodniu Kariery na Krakówce</title>
@@ -91,6 +84,13 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">4eb206af0ac7e6f4beba832895179950ccf05460d4ec0ca809bc81aef29ef052</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piotrkowska pisarka znów sięgnęła po miejskie legendy – nowe opowiadanie Agnieszki Kulbat</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/piotrkowska-pisarka-znow-siegnela-po-miejskie-legendy-nowe-opowiadanie-agnieszki-kulbat-r4786</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">7161cf10409e4f52a11482cc03a1b4fde7a9dd69aa1ac25a221132d8e7b5ccd2</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
