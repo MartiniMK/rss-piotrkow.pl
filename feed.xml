@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:46:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:54:28 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,20 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Honorowi dawcy krwi mają w Piotrkowie swoje rondo</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/honorowi-dawcy-krwi-maja-w-piotrkowie-swoje-rondo-r4774</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">5fd2458aa2e98b2e6780ff88ef2087f3f07e90918d7bbce64085a7f7c5c3b5f6</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PSZOK nieczynny w sylwestra</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/pszok-nieczynny-w-sylwestra-r4775</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">5ea20d3e5631ad6e8f3552173270f5cfa2a8857d8dce897ca4532a9a33bf4516</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>W weekend otwarcie miejskiego lodowiska przy ul. Żwirki – niespodzianki i wejście za złotówkę</title>
@@ -55,6 +41,13 @@
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/piotrkowscy-uczniowie-ucza-sie-jak-bezpiecznie-korzystac-z-internetu-r4780</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">4eb206af0ac7e6f4beba832895179950ccf05460d4ec0ca809bc81aef29ef052</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Przepiękna sala sensoryczna już cieszy maluchy w miejskim żłobku</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/przepiekna-sala-sensoryczna-juz-cieszy-maluchy-w-miejskim-zlobku-r4782</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">9f54d7994bfb9deb8232285e5fec2b81bbfd340b0b89a9451cce216d4792718c</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
@@ -91,6 +84,13 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">2cd06e61f9198bc239538ddad9acc881b0eff88ca86edc5f1bb2bd7482c84a69</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Co robić w święta w Piotrkowie? Spędź ten czas aktywnie!</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/co-robic-w-swieta-w-piotrkowie-spedz-ten-czas-aktywnie-r4779</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">09104bfb3f71aa684c1b3b70fdabf12b867dc87c9ea0dae34d18ef0a227e8fd2</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
