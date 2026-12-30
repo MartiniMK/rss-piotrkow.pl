@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>GitHub Actions + Python (feedgen)</generator>
     <language>pl</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:55:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:41:50 +0000</lastBuildDate>
     <item>
       <title>Awaria portalu miejskiego</title>
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/awaria-portalu-miejskiego-r335</link>
@@ -21,13 +21,6 @@
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">dd68b43cc6fc725c3417660b0b82b7d0858d221ec4f3f1e58eaeaa85d449b1cc</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nauczycielki piotrkowskich szkół z awansami zawodowymi</title>
-      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/nauczycielki-piotrkowskich-szkol-z-awansami-zawodowymi-r4790</link>
-      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
-      <guid isPermaLink="false">227e37cbc3c84ca2ea7491f4999190419b887994b00daa072e03869da611dc49</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Betlejemskie Światło Pokoju od harcerzy dotarło do Urzędu Miasta</title>
@@ -90,6 +83,13 @@
       <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/10-mln-zl-na-nowoczesne-cieplownictwo-w-piotrkowie-trybunalskim-r4806</link>
       <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
       <guid isPermaLink="false">f69730c0f1b7cc145ceff3b3771b2d6236311db0023201c7d4ad9293f9952d7f</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Harmonogramy odbioru odpadów na I kwartał 2027 roku</title>
+      <link>https://www.piotrkow.pl/nasze-miasto-t70/aktualnosci-a75/harmonogramy-odbioru-odpadow-na-i-kwartal-2027-roku-r4809</link>
+      <description>PIOTRKÓW TRYBUNALSKI - bogata historia, atrakcyjne położenie w centrum Polski, tereny inwestycyjne, ciekawa architektura, miasto wielu kultur, atrakcje turystyczne, kulturalne, sportowe. Ponad 800 lat istnienia.</description>
+      <guid isPermaLink="false">b6060e4f8ee2a2fc9f1abd934757f79689b8f4b2f4c9fee81154eb4d38dce9bb</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
